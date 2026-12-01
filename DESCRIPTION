@@ -1,10 +1,19 @@
 Package: survidm
 Type: Package
 Title: Inference and Prediction in an Illness-Death Model
-Version: 1.3.2
-Date: 2021-06-23
-Author: Luis Meira-Machado, Marta Sestelo and Gustavo Soutinho
-Maintainer: Marta Sestelo <sestelo@uvigo.es>
+Version: 1.3.3
+Date: 2026-12-01
+Authors@R: c(person(given = "Luis",
+                    family = "Meira-Machado",
+                    role = "aut"),
+             person(given = "Marta",
+                    family = "Sestelo",
+                    role = c("aut", "cre"),
+                    email = "sestelo@uvigo.es",
+                    comment = c(ORCID = "0000-0003-4284-6509")),
+             person(given = "Gustavo",
+                    family = "Soutinho",
+                    role = "aut"))
 Description: Newly developed methods for the estimation of several probabilities
       in an illness-death model. The package can be used to obtain nonparametric and 
       semiparametric estimates for: transition probabilities, occupation probabilities, 
@@ -19,9 +28,14 @@ License: GPL-3
 LazyData: true
 Imports: KernSmooth, np, survival, doParallel, parallel, doRNG,
         foreach, TPmsm, Rcpp, ggplot2, gridExtra, plotly
-RoxygenNote: 7.1.1
 LinkingTo: Rcpp
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: yes
-Packaged: 2021-06-24 13:42:18 UTC; sestelo
+Packaged: 2026-12-01 19:17:06 UTC; sestelo
+Author: Luis Meira-Machado [aut],
+  Marta Sestelo [aut, cre] (ORCID:
+    <https://orcid.org/0000-0003-4284-6509>),
+  Gustavo Soutinho [aut]
+Maintainer: Marta Sestelo <sestelo@uvigo.es>
 Repository: CRAN
-Date/Publication: 2021-06-24 23:20:02 UTC
+Date/Publication: 2026-12-01 20:10:03 UTC

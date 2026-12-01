@@ -1,4 +1,4 @@
-adbc6372a0058909ca80549eae9da026 *DESCRIPTION
+5cf6516af634eb6ed65b28a35194c7cd *DESCRIPTION
 4b7289ddfadccf1eb40985219723c1ff *NAMESPACE
 08635af629466735508189f08e526296 *R/Beran.R
 327d9972d9327079ffd4c1ff4c158321 *R/CIF.R
@@ -8,11 +8,11 @@ af59d54ca1850dfbd9be1a7fcb0438f6 *R/KM.R
 fac289ac9ca751fd20c99dc3dd1b09cf *R/LLW.R
 b2aede368adbcd9437dc7566c78d9f09 *R/NWW.R
 e1a85c9d9620724837a84d1c480dd9fc *R/PKM.R
-df80d5b2d316ebbb5943ab8f7e30907c *R/PKMW.R
+42dee64b10093e86894a16cb91357d03 *R/PKMW.R
 3b6f89eb92b35bd206f1670eaf4897f7 *R/autoplot.survIDM.R
 4bfc0045486b888d44d525720f97ee3b *R/cifIPCW.R
-8a6f43abffd3075dd1f3afb00b07dece *R/coxidm.R
-d1495bded90dd828fb704740b7247e1d *R/markov.test.R
+dc8fb8e04353c311d87da2d9c4878e2a *R/coxidm.R
+2f847b39383240185c22ae0e3321601a *R/markov.test.R
 ce727e5329b366c3cd281f6189f0a0da *R/nevents.R
 bac8999844e7ad76d5a14d4516ba683b *R/plot.survIDM.R
 586b38ac5aba102d46d3019b641dc634 *R/print.survIDM.R
@@ -31,9 +31,9 @@ d13ba5f362def4dfa54f45c3ef80f4ac *R/tpLM.R
 8242f38abe117b50ddff57f2e2393a84 *R/tpPAJ.R
 595da7fa4347a3b9a2511f126d81eb46 *R/tpPLM.R
 01100e239103e6626e7abed21075cfd2 *R/tpPLMAJ.R
-e3bc8affceebb5bcced348a8ac873d5e *R/tprob.R
+7d775f5bef13583214445d142fcb0579 *R/tprob.R
 bc15a2577ad90d8d5263a347aea38e5d *README.md
-d4be6826a7f4fdae3f4ff7417e89a71d *build/partial.rdb
+e0dab7936a29157e8817047e3ac38d7b *build/partial.rdb
 780b45147d06c1ad2e944473fdddfe14 *data/bladderIDM.rda
 83d941be99dea95d650a16053c8c71a0 *data/colonIDM.rda
 36983325b9c1c0a1262c6e25227a0eeb *man/Beran.Rd
@@ -56,6 +56,6 @@ ebc483f5fc84ad073651b1eaffe160f2 *man/summary.cmm.Rd
 4718fee17b737f04527af9297a56c973 *man/summary.survIDM.Rd
 506cc92df9569f3ad36ead38c63038e3 *man/survIDM.Rd
 741ce503719ac1b4f58fb6f180864a68 *man/survidm-package.Rd
-a26af0b1b254d3d73fdef298042929c8 *man/tprob.Rd
-8b21a7b9879b1fc845791b4a09e191ba *src/survidm_init.c
+cc7f32d21fdde7e2e730d87dcf6599fc *man/tprob.Rd
+7b6cbc364f5a39f629cde75a9f10a521 *src/survidm_init.c
 bd2806c8137b7f062d68b99d313ec0e0 *src/survivalBIV.c
